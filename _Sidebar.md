@@ -3,7 +3,8 @@
 ***
 
 [Implementation Notes](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Implementation-Notes)
-[Definitions](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Definitions)
+>
+>[Definitions](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Definitions)
 ***
 [Meeting Notes](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Meeting-Notes)
 > 
