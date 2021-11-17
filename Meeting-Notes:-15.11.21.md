@@ -13,8 +13,8 @@ TODOS:
 1. Testing
 2. Implement Methods:
    * aTail
-   * 'isConcreteElementOf_List'
-   * 'isConcreteElementOf_Option'
+   * isConcreteElementOf_List
+   * isConcreteElementOf_Option
    * widening - Operator
    * Concretization-Function
 
