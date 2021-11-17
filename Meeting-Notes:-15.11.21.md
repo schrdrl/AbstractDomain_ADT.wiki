@@ -16,5 +16,6 @@ TODOS:
    * 'isConcreteElementOf_List'
    * 'isConcreteElementOf_Option'
    * widening - Operator
+   * Concretization-Function
 
 
