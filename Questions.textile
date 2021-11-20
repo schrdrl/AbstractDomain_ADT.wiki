@@ -6,9 +6,9 @@ val i3 = Intervals.(IntegerVal(8), IntegerVal(35))
 
 val a = aTail(ACons(_,ANil) //ANone
 val b = aTail(ACons(i1, ACons(i2, ANil)) //ASome(i2)
-val c = aTail(ACons(i1, ACons(i2, AMany(i3))) //widen(ASome(i2), AMaybe(i3))
+val c = aTail(ACons(i1, ACons(i2, AMany(i3))) //widen(i2, AMany(i3))
 
-=> Summary Node for AMany 
+=> Summary Node for AMany => widening?
 
 ***
 
