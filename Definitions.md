@@ -16,6 +16,6 @@ trait AOption[+A]
 * Forms:
   * ANone
   * ASome(_)
-  * AMaybe(_) = = ANone ≀ ASome(_)
+  * AMaybe(_) = ANone ≀ ASome(_)
 
  
