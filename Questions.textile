@@ -16,8 +16,8 @@ widen_Mixed(c, b)
 ***
 
 3. widen - Operator
-=> widen Interval of ALists => returns AInt
-=> widen AList: Pattern Matching => returns AList (necessary?)
+-> widen Interval of ALists => returns AInt
+-> widen AList: Pattern Matching => returns AList (necessary?)
 
 ***
 
