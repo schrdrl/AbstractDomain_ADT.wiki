@@ -42,9 +42,13 @@ Cases:
 Cases:
 * ANil ∇ ANil = ANil
 * ANil ∇ AMany(a) = AMany(a)
+* AMany(a) ∇ ANil = AMany(a)
 * ANil ∇ ACons(a,as) = AMany(a) ∇ as
+* ACons(a,as) ∇ ANil = AMany(a) ∇ as
 * AMany(a) ∇ AMany(b) = AMany(a ∪ b)
 * AMany(a) ∇ ACons(b,bs) = AMany(a ∪ b) ∇ bs
+* ACons(b,bs) ∇ AMany(a)= AMany(a ∪ b) ∇ bs
 * ACons(a, as) ∇ ACons(b, bs) = ACons(a ∪ b, as ∇ bs)
+
 
  
