@@ -7,4 +7,4 @@ TODOS
 * Revise already implemented methods
   * output type
   * ASome and AMaybe cases
-* Test: widen_List with loop example
+* Test: widen_AList and widen_AOption with loop example
