@@ -8,7 +8,7 @@ Cases:
 * AMany(a) ∇ ACons(b,bs) = AMany(a ∪ b) ∇ bs
 * ACons(a, as) ∇ ACons(b, bs) = ACons(a ∪ b, as ∇ bs)
 
-*Examples:
+Examples:
 * ACons([1,1], ACons([2,2], ANil)) ∇ ANil = AMany([1,2])
 * ANil ∇ AMany([2,8]) = AMany([2,8])
 * AMany([2,8]) ∇ AMany([-1,5]) = AMany([-1,8])
