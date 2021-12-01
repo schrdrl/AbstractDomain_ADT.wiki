@@ -4,7 +4,7 @@
 
 ***
 `trait AList`
-* Represents the different Forms AList can have
+* Usage: Represents the different Forms AList can have
 * Forms:
   * ANil
   * ACons(head: AInt, tail: AList)
@@ -17,6 +17,14 @@
   * ANone
   * ASome(_)
   * AMaybe(_) = ANone ≀ ASome(_)
+
+***
+`trait ABool`
+* Usage: Representation of boolean values
+* Forms:
+  * ATrue
+  * AFalse
+  * AUnknown = ATrue ≀ AFalse
 
 ***
 `union`
