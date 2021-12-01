@@ -6,7 +6,7 @@
 >
 * [Definitions](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Definitions)
 * [Examples: Basic Functions](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Examples:-Basic-Functions)
-[Examples: Loop](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Examples:-Loop)
+* [Examples: Loop](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Examples:-Loop)
 ***
 [Meeting Notes](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Meeting-Notes)
 > 
