@@ -58,5 +58,13 @@ Cases:
 * ACons(b,bs) ∇ AMany(a)= AMany(a ∪ b) ∇ bs
 * ACons(a, as) ∇ ACons(b, bs) = ACons(a ∪ b, as ∇ bs)
 
+***
 
+`intersect`
+
+***
+
+`subset`
+
+***
  
