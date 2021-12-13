@@ -36,7 +36,7 @@ Cases:
 * ANil ∪ AMany(a) = {AMany(a)}
 * ANil ∪ ACons(a,as) = {AMany(a) ∪ as} or {ANil, ACons(a, as)}
 * AMany(a) ∪ AMany(b) = {AMany(a ∪ b)}
-* AMany(a) ∪ ACons(b,bs) = {AMany(a ∪ b) ∪ bs}
+* AMany(a) ∪ ACons(b, bs) = {AMany(a ∪ b) ∪ bs} // //analog: ACons(a, as) ∪ Many(b) 
 * ACons(a, as) ∪ ACons(b, bs) = {ACons(a ∪ b, as ∪ bs)}
  
 
@@ -59,12 +59,35 @@ Cases:
 * ACons(a, as) ∇ ACons(b, bs) = ACons(a ∪ b, as ∇ bs)
 
 ***
-
 `intersect`
+* symmetric operation
+* returns a Set
+
+Cases:
+* ANil ∩ ANil = {ANil} 
+* ANil ∩ AMany(a) = {ANil}
+* ANil ∩ ACons(a, as) = {ANil}
+* AMany(a) ∩ AMany(b) = {AMany(a ∩ b)}
+* AMany(a) ∩ ACons(b, bs) = {ACons(a ∩ b) AMany(a) ∩ bs} //analog: ACons(a, as) ∩ Many(b) 
+* ACons(a, as) ∩ ACons(b, bs) = {ACons(a ∩ b, as ∩ bs)}
 
 ***
-
 `subset`
+* equivalent: `<=`
+* checks whether the left side of `<=` is a subset of the right side
+* ANil is always a subset of any AList
+* not symmetric
+
+Cases:
+* (ANil, ANil) = true
+* (ANil, ACons(b, bs)) = true
+* (ANil, AMany(b)) = true
+* (ACons(a, as), ANil) = false
+* (AMany(a), ANil) = false
+* (AMany(a), AMany(b)) = a <= b
+* (AMany(a), ACons(b, bs)) = (a <= b) && subset_AList(AMany(a), bs)
+* (ACons(a as), AMany(b)) = (a <= b) && subset_AList(as, AMany(b))
+* (ACons(a, as), ACons(b, bs)) = (a <= b) && subset_AList(as, bs)
 
 ***
  
