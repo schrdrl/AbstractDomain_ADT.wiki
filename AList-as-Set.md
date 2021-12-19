@@ -1,7 +1,7 @@
 Traits:
-* AList with cases ANil, ACons and AMany
-* AOption with cases ANone, ASome and AMaybe
-* ABool with cases ATrue, AFalse and AUnknown
+* AList with cases ANil, ACons and AMany (with AMany =ANil ≀ ACons)
+* AOption with cases ANone, ASome and AMaybe (with AMaybe = ANone ≀ ASome)
+* ABool with cases ATrue, AFalse and AUnknown (with AUnknown = ATrue ≀ AFalse)
 
 ***
 Method signatures:
