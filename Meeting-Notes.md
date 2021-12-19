@@ -4,3 +4,4 @@ Short summary of discussed topics and TODOs
 * [Meeting Notes: 15.11.21](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Meeting-Notes:-15.11.21)
 * [Meeting Notes: 22.11.21](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Meeting-Notes:-22.11.21)
 * [Meeting Notes: 29.11.21](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Meeting-Notes:-29.11.21)
+* [Meeting Notes: 14.12.21](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Meeting-Notes:-14.12.21)
