@@ -6,6 +6,6 @@ Traits:
 ***
 Method signatures:
 
-* aHead (l: Set[AList]): Set[AOption[AInt]]
-* aTail (l: Set[AList]): Set[AOption[AList]]
-* isNil (l: Set[AList]): Set[ABool]
+* aHead (l: Set[AList]): Set[Set[AOption[AInt]]]
+* aTail (l: Set[AList]): Set[Set[AOption[AList]]]
+* isNil (l: Set[AList]): Set[Set[ABool]]
