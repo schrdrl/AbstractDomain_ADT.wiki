@@ -1,4 +1,4 @@
-`AInt`:
+`AInt`
 * Is an Interval 
 * Form: _Interval(lb, ub)_
 
