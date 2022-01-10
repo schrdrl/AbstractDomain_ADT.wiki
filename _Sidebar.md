@@ -4,7 +4,7 @@
 
 [Implementation Notes](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Implementation-Notes)
 >
-* [Definitions](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Definitions)
+* [Definitions: AList](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Definitions:-AList)
 * [Examples: Basic Functions](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Examples:-Basic-Functions)
 * [Examples: Loop](https://github.com/schrdrl/AbstractDomain_ADT/wiki/Examples:-Loop)
 * [AList as Set](https://github.com/schrdrl/AbstractDomain_ADT/wiki/AList-as-Set)
