@@ -49,9 +49,10 @@ DONE:
 * isConcreteElementOf
 * intersect_ABool
 * union_ABool
+* !
 
 TODO:
-* !
+
 
 ***
 
