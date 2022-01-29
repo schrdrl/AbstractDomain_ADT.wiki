@@ -1,4 +1,5 @@
 **`AList`**
+
 DONE:
 * head -> aHead
 * tail -> aTail
@@ -20,6 +21,7 @@ TODO:
 ***
 
 **`AInt`**
+
 DONE:
 * integerWtoInt
 * <= (not subset, i1 < i2 || i1 == i2)
@@ -38,6 +40,7 @@ TODO:
 ***
 
 **`ABool`**
+
 DONE:
 * &&
 * ||
@@ -53,6 +56,7 @@ TODO:
 ***
 
 **`AOption`**
+
 DONE:
 * isConcreteElementOf
 * union_AOption[AInt]
@@ -68,6 +72,7 @@ TODO:
 ***
 
 **`AState`, `AStmt` and `ATest`**
+
 DONE:
 * AState
 * AStmt
@@ -93,6 +98,7 @@ TODO:
 
 ***
 **`Abstract Transformers`**
+
 DONE:
 * AIf
 * AWhile
